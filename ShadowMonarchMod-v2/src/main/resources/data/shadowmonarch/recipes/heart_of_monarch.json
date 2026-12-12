@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NSN",
+    "EDE",
+    "NSN"
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "S": { "item": "minecraft:nether_star" },
+    "E": { "item": "shadowmonarch:echo_of_sovereign" },
+    "D": { "item": "minecraft:dragon_egg" }
+  },
+  "result": {
+    "item": "shadowmonarch:heart_of_monarch",
+    "count": 1
+  }
+}

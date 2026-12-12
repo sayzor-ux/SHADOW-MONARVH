@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OEO",
+    "ENE",
+    "OEO"
+  ],
+  "key": {
+    "O": { "item": "minecraft:crying_obsidian" },
+    "E": { "item": "minecraft:ender_pearl" },
+    "N": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "item": "shadowmonarch:echo_of_sovereign",
+    "count": 1
+  }
+}
